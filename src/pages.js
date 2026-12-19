@@ -137,7 +137,7 @@ function layout({ title, content }) {
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <meta property="og:title" content="${title} - Things 3 MCP">
   <meta property="og:description" content="Personal remote MCP server for Things 3 Cloud">
-  <meta property="og:image" content="https://things3mcp.org/icon-512.png">
+  <meta property="og:image" content="https://things3-mcp-connector.mimes.workers.dev/icon-512.png">
   <style>${styles}</style>
 </head>
 <body>
@@ -161,7 +161,7 @@ export function landingPage() {
       <p>A personal remote MCP server running in the cloud. Access your Things 3 to-dos, inbox, and projects from Claude, ChatGPT, or any remote AI assistant—no Mac required.</p>
       <div style="background: rgba(0,0,0,0.04); border-radius: 12px; padding: 14px; font-family: ui-monospace, Menlo, monospace; font-size: 13px; text-align: left; word-break: break-all; margin-bottom: 20px;">
         <strong>MCP Endpoint:</strong><br>
-        <code>https://things3mcp.org/mcp</code>
+        <code>https://things3-mcp-connector.mimes.workers.dev/mcp</code>
       </div>
     `,
   });

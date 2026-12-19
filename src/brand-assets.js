@@ -1,4 +1,4 @@
-export const CONNECTOR_ORIGIN = "https://things3mcp.org";
+export const CONNECTOR_ORIGIN = "https://things3-mcp-connector.mimes.workers.dev";
 export const CONNECTOR_MCP_URL = `${CONNECTOR_ORIGIN}/mcp`;
 
 export const REMOTE_SERVER_INFO = {

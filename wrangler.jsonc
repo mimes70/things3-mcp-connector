@@ -3,15 +3,12 @@
   "name": "things3-mcp-connector",
   "observability": { "enabled": true, "head_sampling_rate": 1 },
   "main": "src/index.js",
-  "account_id": "059585806715245840e5581f7174246d",
-  "workers_dev": false,
+  "account_id": "cbe44b6cd36e4e8bf510669e570e06ed",
+  "workers_dev": true,
   "compatibility_date": "2026-03-10",
   "compatibility_flags": ["nodejs_compat"],
-  "routes": [
-    { "pattern": "things3mcp.org", "custom_domain": true }
-  ],
   "kv_namespaces": [
-    { "binding": "OAUTH_KV", "id": "0ac01283159e43389b0554119d5e3438" }
+    { "binding": "OAUTH_KV", "id": "7a4592669217401aab7c1eacd52cd026" }
   ],
   "durable_objects": {
     "bindings": [
@@ -28,8 +25,8 @@
     "run_worker_first": true
   },
   "vars": {
-    "CONNECTOR_BASE_URL": "https://things3mcp.org",
-    "USER_TIMEZONE": "America/New_York",
-    "MCP_ALLOWED_ORIGINS": "https://chatgpt.com,https://claude.ai,https://claude.com,https://chat.mistral.ai,https://lechat.mistral.ai"
+    "CONNECTOR_BASE_URL": "https://things3-mcp-connector.mimes.workers.dev",
+    "USER_TIMEZONE": "Europe/Lisbon",
+    "MCP_ALLOWED_ORIGINS": "https://chatgpt.com,https://claude.ai,https://claude.com,https://chat.mistral.ai,https://lechat.mistral.ai,https://grok.com"
   }
 }
